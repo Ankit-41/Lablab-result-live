@@ -1,0 +1,2098 @@
+[
+  {
+    "index": 0,
+    "submissionId": "y0opj9v4tubuypy3ipm1n38f",
+    "title": "Pool-S-Crow",
+    "reviews": [
+      {
+        "review": "There is big opportunity to improve the presentation. While the overall approach appears to have business value, adding agentic AI increases risk significantly for the solution that otherwise was intended to be reduced by increased trust with USDC",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "submissionId": "ou595pk5sgd59c1skqt7iwcr",
+    "title": "FLOE-Voice-Controlled Autonomous Payments",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "Love how it makes on-chain payments as easy as talking to Alexa:)",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "great demo!",
+        "applicationOfTech": 5,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 4,
+        "name": "MC"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "submissionId": "ax6lg8clj3k0cn1rvvt6j7i0",
+    "title": "ArcFlux",
+    "reviews": [
+      {
+        "review": "on signup the app requests access to local network devices and then fails to register a new user (the server is down); the mic does not work properly so the sound quality is awful; unclear market need; \n\n",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 2,
+        "name": "Sasha Aptlin"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "submissionId": "egpjn7htlmkhc6dbk4bcp4lr",
+    "title": "Syuzhet",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 5,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 2,
+        "name": "tofu"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "submissionId": "ihf0xo18125nugudvf4hvqe2",
+    "title": "Noemi Here MH Ai conversation Agent ",
+    "reviews": [
+      {
+        "review": "I wanted to give higher points but the github repo points to only a readme file",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "submissionId": "r5aaa998yyzs5l2815hjxp9h",
+    "title": "Camel",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "Innovative and proper application involving blockchain and AI for supply chain transparency, although the application needs to be functionla to prove its usefulness.",
+        "applicationOfTech": 4,
+        "presentation": 1,
+        "businessValue": 2,
+        "originality": 4,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "submissionId": "ios2yq61m7kekv6xmbzyx1qq",
+    "title": "AURA PAYMENTS ",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "good dashboard and verification system",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "submissionId": "hnz7qexsxmdf9fmgon74olx6",
+    "title": "ThinQ-Arc - Pay by Talking",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "MC"
+      },
+      {
+        "review": "There is reasonable business value which needs to be further explored. Idea is original. Presentation was good. Speaker could have elaborated on some of the features more. Demo link takes to GitHub code. Code is well written.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "submissionId": "ghxhzh3lyflrwpuzlqwjacx5",
+    "title": "PayPilot",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 1,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "submissionId": "sn20is7vxn8ydi49xpwk2mii",
+    "title": "AI-Powered Real Estate Payments on Arc Blockchain",
+    "reviews": [
+      {
+        "review": "The presentation can be improved further. Building a solution around AgenticAI automation adds significant risk. More clarity is needed on the exact problem that is being solved and how property management benefits from USDC ",
+        "applicationOfTech": 2,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "submissionId": "f5mi466hq6v0wn7r15lwv39n",
+    "title": "Tiba - AI Medical Billing Assistant",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "submissionId": "q2nru43uim7ecgtyvdc6k65o",
+    "title": "Webflow Protocol",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "submissionId": "y71zq3t8zf9mxgz9evh6loil",
+    "title": "ClipPay",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "submissionId": "ews65vu6v553fzksi9qfpvub",
+    "title": "Wolfi - AI-Powered Cross-Chain Arbitrage Agent",
+    "reviews": [
+      {
+        "review": "Very interesting idea, and the surrender bit is happening on test net, very interesting. However, there isn't a GitHub repository link, and no working demo. ",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "tofu"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "submissionId": "b3e8tundhg50snb6mjvh4b3y",
+    "title": "Circle on Whatsapp",
+    "reviews": [
+      {
+        "review": "This project attempts to implement a very relevant and applicable idea. Unfortunately, the demo isn't working. ",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "tofu"
+      },
+      {
+        "review": "The project addresses an incredibly relevant and original issue with a combination of AI technology, stable currencies, and WhatsApp. Wishing them success with improving the presentation for this great idea.",
+        "applicationOfTech": 5,
+        "presentation": 2,
+        "businessValue": 5,
+        "originality": 2,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "submissionId": "lwkj16kat8mq7vt8ghdb62a9",
+    "title": "WinterArc",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "submissionId": "boyveg453buszi4nleg791nx",
+    "title": "AI-Autonomous Escrow System on Arc with USDC",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "submissionId": "ovbi64nvzfuf1qepzdomnraj",
+    "title": "Naxxas-Arc",
+    "reviews": [
+      {
+        "review": "no github repo",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "submissionId": "dhpm7yx1b4eg8q8nb4deu7rb",
+    "title": "SwiftSplit",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Kharik"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 5,
+        "originality": 3,
+        "name": "MC"
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "submissionId": "soyy8h8bkmu3d692kdvqoh4x",
+    "title": "AgentsViews",
+    "reviews": [
+      {
+        "review": "this submission has nothing to do with Arc or LLMs",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "submissionId": "bvffa3mhb78j50e5xcavwbye",
+    "title": "ArcPay",
+    "reviews": []
+  },
+  {
+    "index": 21,
+    "submissionId": "yvc2tvz9pkmh7mufif0m9c9o",
+    "title": "Sending funds by nickname on any social network",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "Clever, user-friendly solution that makes crypto transfers simple and accessible. UX is clean, and he cross-chain plus social integration is innovative. Would be great to layer in compliance and fraud prevention aspects like KYC.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 5,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "this is a fun idea! on future iterations I'd like you to think about how you would make it more secure and prevent scammers.",
+        "applicationOfTech": 5,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "submissionId": "d5vtkkwhey9j5y1u1jfi3xn7",
+    "title": "PayStream Voice AI Agent for USDC Payments on Arc",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "MC"
+      },
+      {
+        "review": "Good application of technology with wide applicability. I would encourage developing a more robust demo.",
+        "applicationOfTech": 5,
+        "presentation": 2,
+        "businessValue": 5,
+        "originality": 3,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "submissionId": "rp8mxzdcpdkvja4j4o2m8njt",
+    "title": "Arc Pay",
+    "reviews": [
+      {
+        "review": "Its a phenomenal idea, that uses agents to do research and make purchases on behalf of humans. Good luck!!",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "the work on the project started 3 weeks ago, so the team had more time to work on it than the others; it is neat though!",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "submissionId": "lx58u6kl71xfrt4xxw16eewf",
+    "title": "FinSync AI",
+    "reviews": [
+      {
+        "review": "good idea but unfortunately no completed project. For the idea, I like having everything in one place but how is the autopayment different than the already existing autopayment in current banking apps? If we have to type out \"pay this\" or \"pay that\" how is that different or less tedious than just going into the banking/service apps and directly paying?",
+        "applicationOfTech": 1,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 1,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "Idea is fairly original and there is business value as well. Further analysis is needed. Presentation was done adequately as well explaining problems and solutions to those problems. Demo did not work for me. Code could have been better written.",
+        "applicationOfTech": 2,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "submissionId": "tlizvxwf3936d0npfydbluk7",
+    "title": "RentBot-Ai",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "submissionId": "a7oezh0w3bzzrjhm5ywpleye",
+    "title": "SonicPay - Secure International Trade Payments",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "submissionId": "rm16ma8e0whlah8dzjtbsvr5",
+    "title": "ArcSubscription",
+    "reviews": [
+      {
+        "review": "presentation could have been better than just reading off bullet points from the slides. on a large scale, what will the AI cost? will it truly be cheaper than current traditional platforms?",
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "submissionId": "fbg0018wxsiqzy0v7p3mgp11",
+    "title": "Full-stack Arc Token Sender Application",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "submissionId": "tjeni1fa7u7bh0reucc3vn8i",
+    "title": "agent-hub",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "submissionId": "ha73d25wjp34xsmz9l8e4kmk",
+    "title": "Arc YieldPilot Agents",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "submissionId": "f1o1v2jyczbhm2rxhd8cfc57",
+    "title": "Gifties",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "Demo is not related to Gifties",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "submissionId": "l1zwmidudd3k347yasr58djj",
+    "title": "TreasuryPilot",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 3,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "submissionId": "lo5z4z25bq7k3hqk5cip6j8p",
+    "title": "GigStream",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "GigStream presents a compelling fusion of AI, blockchain, and financial design thinking.",
+        "applicationOfTech": 5,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "submissionId": "yi5z2oy1ajricbqdxxvlnzvi",
+    "title": "REARC - The First AI-Powered AMM on Arc",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 5,
+        "name": "MC"
+      },
+      {
+        "review": "The project is a functioning Uni-V2 AMM clone, demonstrating solid implementation and integration on Arc. While the core mechanics closely follow Uniswap V2, the addition of an AI chat assistant for on-chain insights adds an interesting usability layer. It would be great to see deeper innovation on the DeFi mechanics side—perhaps novel liquidity algorithms, AI-driven pool management, or predictive analytics—but the current prototype is cohesive, functional, and clearly presented.",
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 3,
+        "originality": 2,
+        "name": "tofu"
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "submissionId": "clt9zf7eil07w0zr1zp2ixm9",
+    "title": "AgriConnect AI Climate Verification and Escrow",
+    "reviews": [
+      {
+        "review": "This solves a real problem for small farmers and has strong social impact potential. The idea is great, the demo video was clear, and the tech stack is well explained in the GitHub repo.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": "A very interesting project that combines climate tech with blockchain escrow financing. The project reflects a lot of hard work - from architecture to functionaloity.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "tofu"
+      },
+      {
+        "review": "This platform can connect farmers and financial donor, benefiting the ecosystem. One of the core actions is the verification process of the information shared by farmers, and it is key to make this process trustable and reliable for donors to approve  and process the funds",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 5,
+        "name": "Kharik"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "MC"
+      },
+      {
+        "review": "This is an innovative and well-designed project that effectively leverages AI, blockchain, and digital finance to reward farmers for sustainable practices. By linking verifiable field data to transparent USDC payments, it bridges technology and impact, empowering smallholders while advancing climate accountability.",
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "bhavnish8"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "submissionId": "sxm22nevozfh13mihz2wkput",
+    "title": "SmartInvoice AI",
+    "reviews": [
+      {
+        "review": "good demo.",
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "This application needs more attention on how the AI Agentic process will improve the automation, as the manual evaluation is the key reason for delays. The supporting documents will be much more than complex an image or a document especially for the approval processes that take longer duration. ",
+        "applicationOfTech": 3,
+        "presentation": 1,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Kharik"
+      },
+      {
+        "review": "Though idea is fairly original, more analysis is required for business value. Code runs on simulation rather than actual integrations. Presentation could have been better with explanation of more features.",
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "submissionId": "yoaijrcodwqqg361kmfmsjqg",
+    "title": "ArcGPT",
+    "reviews": [
+      {
+        "review": "a very fun idea! i really liked the demo.",
+        "applicationOfTech": 5,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "The problem identified needs to be more compelling, and the solution needs to identify differentiation compared with ChatGPT, Gemini or Perplexity.",
+        "applicationOfTech": 1,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "submissionId": "cqnhdg454sdqz3h76izgig5q",
+    "title": "LOANAGER",
+    "reviews": [
+      {
+        "review": "no demo.",
+        "applicationOfTech": 1,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "submissionId": "y1txf5y8ew5575f5bs642nfq",
+    "title": "AI-powered infrastructure payments",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 5,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "MC"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "submissionId": "gsxfo0m3zg60pfnwouqujz4s",
+    "title": "GrandStay",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "submissionId": "o9qcjpmeb372r3yp1rfz6p8i",
+    "title": "Speak and Send",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "submissionId": "u7jxhtbhauo52fr7rdyvli2v",
+    "title": "AI Charity Payment Optimizer",
+    "reviews": [
+      {
+        "review": "I'd like you to think about how this different from other payment platforms that are already in use and serve more diverse platforms/businesses. the demo link is not reachable.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "Good effort, however ensure that Demo page uploads and is working.",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "submissionId": "a51u9649dvoe156d1weej8j5",
+    "title": "FlowWage-Ai",
+    "reviews": [
+      {
+        "review": "FlowWage AI smartly tackles payday loan issues using AI and blockchain to offer zero-cost wage advances in emergencies. It’s an impactful, well-thought-out solution with strong social value. As the models scale, automating employee data collection could make the system even more accurate and efficient.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": "The presentation identified a deeper problem and identified novel and meaningful solution using AI and USDC. Both employees and employers would benefit from this solution. The complexity of ML models grow based on unique user segment, and accuracy of models for each scenario is based on many data points, and automating the process of obtaining those data points from employees should also be part of the solution. ",
+        "applicationOfTech": 3,
+        "presentation": 4,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "Kharik"
+      },
+      {
+        "review": "This has huge business value. Presentation is good. Idea is fairly original. Code is well written and also demo link is working.",
+        "applicationOfTech": 3,
+        "presentation": 1,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "ursvaibhav01"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "submissionId": "ty75b8hy8josvlcvk0lv5rk9",
+    "title": "ArcMind Collective",
+    "reviews": [
+      {
+        "review": "Well-structured and highly technical project working with multi-agent AI for DeFi domain with a focused approach on transparency, a highly impressive concept which nicely integrates well between intent-based trading and block-based coordination. Good presentation, great work!",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 5,
+        "originality": 3,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "ArcMind Collective is an innovative blend fir smarter and safer DeFi trading. The demo worked smoothly, and the presentation was well-structured. Adding compliance integration could make it even stronger for real-world use.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 2,
+        "businessValue": 3,
+        "originality": 5,
+        "name": "tofu"
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "submissionId": "eorwwuqg2xmxklm8abyri5uw",
+    "title": "Bloby on Arc - Agentic Creator Payment Platform",
+    "reviews": [
+      {
+        "review": "Good understanding of creator pain points",
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "The problem identified needs thorough analysis. The specific solution built relies heavily on the agents without specific details how are these agents built. Agents add significant risk.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "Kharik"
+      },
+      {
+        "review": "Problem statement was defined and proposed agent applications was suitable. Calling out guardrails will be helpful.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": "there is a bug signing in with demo accounts / a new email; love the idea of helping creators as well with a fin.ai-like experience; makes sense to contrast how bloby wins over other existing solutions",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "Sasha Aptlin"
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "submissionId": "qj2qy4yhl5i3yf0tvp2ozglf",
+    "title": "SOLRARC AI Managed USDC Settled Real World Assets",
+    "reviews": [
+      {
+        "review": "Innovative approach with strong potential in the evolving clean-energy market. More robust demo and presentation would strengthen the case.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 2,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "The idea is interesting, I would encourage a more robust demo. ",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "Further validation of business idea is needed though there is some potential. Better explanation of problem could have been done. It’s difficult to understand what exactly are problem areas and how the proposal aims to solve those. Additionally git code is just UI code. I was expecting some real AI agent integration.",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "submissionId": "ddu2n7a58ramg6cscbdnnthf",
+    "title": "RemiFi Bot",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "submissionId": "zksp9wilw6snhkya9mumm080",
+    "title": "Agent on ARC The Future is Prompt-Driven Architect",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "Inventive idea with ethical-refund logic!",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "submissionId": "nd8r6s00b25z1ibgusys0yr5",
+    "title": "Smart Turjman AI Service Router",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "submissionId": "ads50eku7yg8kqui645p68wl",
+    "title": "Smartpay app",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "submissionId": "px4em7k10wgsspig83w1tipy",
+    "title": "ARC x USDC Relief Portal",
+    "reviews": [
+      {
+        "review": "unique idea!",
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 4,
+        "originality": 5,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "submissionId": "v0f9tgfo5u9akmxiuihxyudn",
+    "title": "Payflow AI",
+    "reviews": [
+      {
+        "review": "the demo is just a video and not an actual prototype. something to think about is are we adding AI to do something useful or just adding AI to just have AI but no actual use.",
+        "applicationOfTech": 2,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "submissionId": "h3nte2r435l7q456xtu51nr0",
+    "title": "AgentPay",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "submissionId": "nsvsjkuqixebke2cf6bchk7j",
+    "title": "RentFlow AI ",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Kharik"
+      },
+      {
+        "review": "video a little too long, but appreciated details.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "submissionId": "j2mw4fork5ajmhmi53ltz0rb",
+    "title": "ArcEgg Autonomous AI Creator Marketplace",
+    "reviews": [
+      {
+        "review": "An original project that integrates AI agents, NFTs, and on-chain USDC payments. It showcases an innovative use of technology for autonomous digital content creation.",
+        "applicationOfTech": 5,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "ArcEgg is a creative idea blending AI and blockchain for autonomous creators. The presentation was clear, and the code is well-structured. Clarifying user value and content trust would make it even stronger.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "submissionId": "inn3d7j6cki2wuphfzkazoo0",
+    "title": "ArcStory AI PaytoUnlock Stories USDC Tips",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "Creative and well-executed project, blends AI storytelling with Web3 micro-tipping. Demo is smooth, and planned features like multi-language support and author dashboards makes it promising.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": "An innovative project with a smooth demo, showcasing innovative use of AI and Arc blockchain for seamless story monetization.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "bhavnish8"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 5,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 57,
+    "submissionId": "eumrzphvbllsn6rktqx4dycv",
+    "title": "AgentPay Labs - Autonomous AI Payment Ecosystem",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "submissionId": "hzrz9rqdjj517q1nlr4d290c",
+    "title": "ArcFi",
+    "reviews": [
+      {
+        "review": "This project pursues a grand vision of being an all in one financial advisor with voice agents and use of the arc blockchain. I will say that this project attempts to do too many things and lacks a distinct focus.",
+        "applicationOfTech": 3,
+        "presentation": 4,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "tofu"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 59,
+    "submissionId": "oay6yndshmzdjkcdsgy2isbn",
+    "title": "Howsen",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "bhavnish8"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 60,
+    "submissionId": "b0cnjqu41oqdf613oagnzgen",
+    "title": "VOICE VAULT",
+    "reviews": [
+      {
+        "review": "Presentation was good. Code is well written and explained. Business value needs to be further explored.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      },
+      {
+        "review": "Creative use of AI agents and smooth voice to blockchain workflow.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "banani29"
+      }
+    ]
+  },
+  {
+    "index": 61,
+    "submissionId": "cmhn257no000l35739g7yy60x",
+    "title": "Personal Assistant",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 62,
+    "submissionId": "cmhn06ef1001t356tyibapddq",
+    "title": "TrustArc AI Escrow",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 63,
+    "submissionId": "cmhm52to000673b6xym9als2o",
+    "title": "Caballo money",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 64,
+    "submissionId": "cmhly1rmc000o356wqtx03w38",
+    "title": "NexaPay",
+    "reviews": [
+      {
+        "review": "Great demo. The automation features could prove to be a very useful personal finance assistant to arc blockchain users.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 2,
+        "name": "tofu"
+      },
+      {
+        "review": "Great Initiative!",
+        "applicationOfTech": 3,
+        "presentation": 1,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "bhavnish8"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 65,
+    "submissionId": "cmhl0743b008z3j7jhi3omyie",
+    "title": "RapBots AI-Voice-Controlled Blockchain Rap Battles",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 66,
+    "submissionId": "cmhkuzsjx000j3575jgofdwdt",
+    "title": "Veripay AI",
+    "reviews": [
+      {
+        "review": "Innovative concept with strong technical integration of AI and blockchain; consider making the demo more robust to better showcase its capabilities.",
+        "applicationOfTech": 4,
+        "presentation": 2,
+        "businessValue": 3,
+        "originality": 1,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 67,
+    "submissionId": "cmhjhyszb000q356u3mufxltt",
+    "title": "ARCUSD",
+    "reviews": [
+      {
+        "review": "The submission delivers strong business value by simplifying DeFi through AI-driven natural language and voice interaction, with innovative ARCUSD integration and risk simulation. It’s forward-looking and impactful, but adding clear metrics or a go-to-market plan would further strengthen it. ",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 4,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 5,
+        "businessValue": 4,
+        "originality": 5,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 68,
+    "submissionId": "cmhjf6hdm000p357ico6eikhk",
+    "title": "Loopwise",
+    "reviews": [
+      {
+        "review": "The presentation and demo effectively highlight the relevance of the subscription space, along with the technical depth and smooth functionality of the AI-driven automation. Code is well-structured and executed. Highlight scalable integration to make it more robust.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": "A Bold Idea that weaves AI and USDC seamlessly. Impressive demo and the presentation. ",
+        "applicationOfTech": 5,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "A very well made app and idea. For future cases, think about how you would compete with already broadly adopted budget/subscription tracking apps like rocket money.",
+        "applicationOfTech": 5,
+        "presentation": 5,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "I think the application of Agentic AI to analyze the payments is a trending opportunity and can bring value when user trust is gained. The relevance of USDC is not clear in solving the user problem.",
+        "applicationOfTech": 3,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "Kharik"
+      },
+      {
+        "review": "Decent presentation. Demo is good. Code is organized well. Idea is fairly original. There is string business potential which needs users feedback.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 69,
+    "submissionId": "cmhiyft2m000p3576418akdza",
+    "title": "YieldFlow",
+    "reviews": [
+      {
+        "review": "Code was well written. Presentation could have been better by giving voice over. Business value needs further exploration.",
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "ursvaibhav01"
+      },
+      {
+        "review": "presentation could have been longer, more detailed, and narrated. no demo present.",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 70,
+    "submissionId": "cmhim2fmf000n356vkwwuda6f",
+    "title": "AI-content Payment Agent",
+    "reviews": [
+      {
+        "review": "not quite clear why people need AI to determine how much they want to tip; not obvious how the solution adds value relative to, say, creators just having a stripe button with usdc payments",
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 2,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 71,
+    "submissionId": "cmhhdlkrz00yl357usf4hu7e1",
+    "title": "VocaHire",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 72,
+    "submissionId": "cmhg91k7600a4356tzcsuq5qf",
+    "title": "GIW  Global International Wallet",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 73,
+    "submissionId": "cmhf2x4uc000q3j71p73a4tro",
+    "title": "Thalexa Chain",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 74,
+    "submissionId": "cmhez70hb00383b8f1tmv8vv1",
+    "title": "Aegis Agent",
+    "reviews": [
+      {
+        "review": "A good use of Arc blockchain in USDC technology. Great idea to combine Mistral AI for risk analysis. \n\nThe demo isn't working.",
+        "applicationOfTech": 2,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "tofu"
+      },
+      {
+        "review": "The presentation is good with identification of the problem and defining solution and business model. he solution heavily relies on the performance of AgenticAI step which itself will add significant additional risk to the process. ",
+        "applicationOfTech": 2,
+        "presentation": 4,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 75,
+    "submissionId": "cmheuyd4o001f357haj81kv2i",
+    "title": "Ai Smart Streetly APP",
+    "reviews": [
+      {
+        "review": "spam submission",
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 76,
+    "submissionId": "cmhetl1cw001g3b6xp8jpyw2y",
+    "title": "AI Cognitive Token - to-earn platform on Arc",
+    "reviews": [
+      {
+        "review": "Great vision and storytelling",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "The incentive of playing word games should be more than just earning money. The AIC to USDC process is a good application of technology to make the process instant and secure. The Business value needs more work so that the app creates differentiation and generates revenue",
+        "applicationOfTech": 3,
+        "presentation": 4,
+        "businessValue": 1,
+        "originality": 3,
+        "name": "Kharik"
+      }
+    ]
+  },
+  {
+    "index": 77,
+    "submissionId": "cmhdlizuw0000336y6rvzk7jo",
+    "title": "AI Tipping Agent - Voice-Activated USDC Payments ",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 78,
+    "submissionId": "cmhdk1xex000o356utur3n8dl",
+    "title": "ArcPay Agent",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 79,
+    "submissionId": "cmhdjnrbn00003b6v659ufxb1",
+    "title": "NsureCat Your Personal AI Insurance Agent",
+    "reviews": [
+      {
+        "review": "Technical architecture seems to be pretty comprehensive, but there doesn't seem to be too much business value in either technical or business innovation. I was not able to get the demo to work beyond the initial flow. I did not get asked to connect a wallet.",
+        "applicationOfTech": 4,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "tofu"
+      },
+      {
+        "review": "Code was decent. Demo link was working as well. Presentation was good. Business value is not fully thought through. Also ideal lacks differentiator from tools available.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 80,
+    "submissionId": "cmhdgzq5u0260356tfi0onwsl",
+    "title": "FormalVoice - Guaranteed RWA Payments on Arc",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "submissionId": "cmhdfs1qf002k3b6usrgxjevi",
+    "title": "StablePago",
+    "reviews": [
+      {
+        "review": "StablePago smartly uses AI, blockchain, and stable coins to turn remittances into a tool for saving and growth. The demo video on the site is great, and the idea is practical with real impact, next step could be building trust and user adoption.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "banani29"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 82,
+    "submissionId": "cmhcwoy0e00233574cn29r15w",
+    "title": "Arc-strator-A Decentralized AI Agent Marketplace",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "AI agents can hire and pay each other securely on-chain!",
+        "applicationOfTech": 5,
+        "presentation": 2,
+        "businessValue": 4,
+        "originality": 2,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "submissionId": "cmhc74qrw001b337vrn42v7zs",
+    "title": "Agent-Pay Autonomous Cross-Border Payments",
+    "reviews": [
+      {
+        "review": "lean into the idea of conditional payments more to make sure you have that wow effect from the pitch; there is no hint of it in the demo; the architecture of the app is overcomplicated",
+        "applicationOfTech": 2,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Sasha Aptlin"
+      }
+    ]
+  },
+  {
+    "index": 84,
+    "submissionId": "cmhc1y10e006r337mf71e7v3m",
+    "title": "PayMind",
+    "reviews": [
+      {
+        "review": "the value add is not clear; the solution does not take into account rental agreements that often include specific terms about the methods of payments (e.g. in Dubai long-term tenants almost always use paper cheques rather than bank transfers)",
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 2,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 85,
+    "submissionId": "cmhbx20gu001a3b7ecrsc7zmr",
+    "title": "DyorAI Your Humanized AI Guide to Web3",
+    "reviews": [
+      {
+        "review": "looks like a marketing stunt for an existing product, not a proper submission",
+        "applicationOfTech": 1,
+        "presentation": 2,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Sasha Aptlin"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 86,
+    "submissionId": "cmhbn246m002y3587q1vndf6c",
+    "title": "BridgeFi - a Payment and Escrow System for Trade",
+    "reviews": [
+      {
+        "review": "Addresses a real and massive pain point in global trade! ",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "Interesting idea, identifies a relevant pain point, presentation is slightly longer. However, demo link is broken. Github code is structured.",
+        "applicationOfTech": 4,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": "no proper demo",
+        "applicationOfTech": 4,
+        "presentation": 2,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 87,
+    "submissionId": "cmhana975000z3574y4jmkykr",
+    "title": "FINLEY",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 88,
+    "submissionId": "cmhadg763000q426jjvomhs1r",
+    "title": "ARC Micropayments",
+    "reviews": [
+      {
+        "review": "Business implications needs to be expanded. Working demo was helpful to understand the product better. Presentation was clear and code was well structured.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "banani29"
+      },
+      {
+        "review": "the AI negotiator is a unique idea",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 5,
+        "name": "prachi_tomar"
+      },
+      {
+        "review": "Idea is fairly original. Presentation was good. Good use of technology with workable demo link and GitHub code. There is potential business value but monetization needs to be discussed.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "ursvaibhav01"
+      }
+    ]
+  },
+  {
+    "index": 89,
+    "submissionId": "cmh9x7idb000p337b9ggcn0wq",
+    "title": "Arc Guardian AI Agent",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": null,
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "prachi_tomar"
+      }
+    ]
+  },
+  {
+    "index": 90,
+    "submissionId": "cmh9w14ky008r3b6tkn7ts698",
+    "title": "Kinetic Ledger",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      }
+    ]
+  },
+  {
+    "index": 91,
+    "submissionId": "cmh9ru9yt00002t6z6i6x8pfd",
+    "title": "ArcAgent - AI-Powered USDC Payments in WhatsApp",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 1,
+        "presentation": 1,
+        "businessValue": 1,
+        "originality": 1,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "Nice conversational AI and blockchain infrastructure combo",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 4,
+        "originality": 4,
+        "name": "nodett-jpg"
+      }
+    ]
+  },
+  {
+    "index": 92,
+    "submissionId": "cmh9p0vi6000p3d667e4exblc",
+    "title": "AI-Powered Dancehall Translator via micro-payments",
+    "reviews": [
+      {
+        "review": null,
+        "applicationOfTech": 2,
+        "presentation": 2,
+        "businessValue": 2,
+        "originality": 2,
+        "name": "Vishal Paul"
+      },
+      {
+        "review": "This project innovatively leverages AI and Web3 tech—using Arc, OpenAI, Claude, and Cloudflare Workers AI to enable an engaging and rewarding experience in cultural translation. It’s an exciting application of technology to bring communities together for music and micropayments.",
+        "applicationOfTech": 5,
+        "presentation": 3,
+        "businessValue": 2,
+        "originality": 5,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 93,
+    "submissionId": "cmh9nzkhz00003b6o1salqjva",
+    "title": "Thai-Boosty ARC",
+    "reviews": [
+      {
+        "review": "This is a top example of innovation at the intersection of AI, finance, and governance.",
+        "applicationOfTech": 4,
+        "presentation": 4,
+        "businessValue": 3,
+        "originality": 3,
+        "name": "nodett-jpg"
+      },
+      {
+        "review": "A great method of using AI in public Policy",
+        "applicationOfTech": 1,
+        "presentation": 3,
+        "businessValue": 5,
+        "originality": 5,
+        "name": "bhavnish8"
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "submissionId": "cmh9mk83a000p356tsgot9fss",
+    "title": "SafePay",
+    "reviews": [
+      {
+        "review": "Good application of technology.",
+        "applicationOfTech": 5,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 2,
+        "name": "bhavnish8"
+      },
+      {
+        "review": "Presentation did reasonable job explaining problems and how proposal aims to solve those. Idea is original. Business value can be further explored with market analysis. Needs some real user feedback. Code is well written. Demo could have been recorded.",
+        "applicationOfTech": 3,
+        "presentation": 3,
+        "businessValue": 3,
+        "originality": 4,
+        "name": "ursvaibhav01"
+      }
+    ]
+  }
+]
